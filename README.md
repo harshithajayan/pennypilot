@@ -1,2 +1,0 @@
-# pennypilot
-Student budgeting website
